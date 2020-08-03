@@ -1,6 +1,9 @@
 ## [COVID-19 Antibody Seroprevalence in Santa Clara County, California. MedRXiv, April 30, 2020](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v2)
 *Eran Bendavid, Bianca Mulaney, Neeraj Sood, Soleil Shah, Emilia Ling, Rebecca Bromley-Dulfano, Cara Lai, Zoe Weissberg, Rodrigo Saavedra-Walker, James Tedrow, Dona Tversky, Andrew Bogan, Thomas Kupiec, Daniel Eichner, Ribhav Gupta, John Ioannidis, Jay Bhattacharya.*
 
+## Review Status
+No review completed. Review this study now
+
 ## Study Pre-review assessment
 |Study characteristic|Value|
 |---|---|
