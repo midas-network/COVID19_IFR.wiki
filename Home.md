@@ -4,7 +4,7 @@
 
 ## Studies ready to be reviewed
 
-* [Bendavid et al., COVID-19 Antibody Seroprevalence in Santa Clara County, California.MedRXiv Apr 30, 2020](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v2) 
+* [Bendavid et al., COVID-19 Antibody Seroprevalence in Santa Clara County, California.MedRXiv Apr 30, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Bendavid_MedRXiv_2020-04-03) 
 * [Russell et al., Estimating the infection and case fatality ratio for coronavirus disease (COVID-19) using age-adjusted data from the outbreak on the Diamond Princess cruise ship, February 2020. Eurosurveillance Mar 26, 2020](https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2020.25.12.2000256#html_fulltext)
 * [Salje et al., Estimating the burden of SARS-CoV-2 in France. Science Jul 20, 2020](https://science.sciencemag.org/content/369/6500/208)|
 * [Roques et al., Using Early Data to Estimate the Actual Infection Fatality Ratio from COVID-19 in France. Biology May 8, 2020](https://www.mdpi.com/2079-7737/9/5/97)
