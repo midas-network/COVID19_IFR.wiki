@@ -3,7 +3,7 @@
 *Verity R., Okell LC., Dorigatti I., Winskill P., Whittaker C., Imai N., Cuomo-Dannenburg G., Thompson H., Walker PGT., Fu H., Dighe A., Griffin JT., Baguelin M., Bhatia S., Boonyasiri A., Cori A., Cucunuba Z., FitzJohn R., Gaythorpe K., Green W., Hamlet A., Hinsley W., Laydon D., Nedjati-Gilani G., Riley S., van Esland S., Volz E., Wang H., Wang Y., Xi X., Donnelly CA., Ghani AC., Ferguson NM.*
 
 ## Review Status
-No review completed. Review this study now
+No review completed. [**Review this study now**](https://docs.google.com/forms/d/11T5AVDPTFk7CXehQFsyYXRV9Gjhfa641BKkgA5e0lLE/edit)
 
 ## Study Pre-review assessment
 |Study characteristic|Value|
