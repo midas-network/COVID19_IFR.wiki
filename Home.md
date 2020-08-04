@@ -1,5 +1,7 @@
 # Welcome to the MIDAS IFR Review Project!
 
+[**Quick link to the review form**](https://docs.google.com/forms/d/11T5AVDPTFk7CXehQFsyYXRV9Gjhfa641BKkgA5e0lLE/edit)
+
 ## Studies that need to be reviewed
 
 * [Bendavid et al., COVID-19 Antibody Seroprevalence in Santa Clara County, California.MedRXiv Apr 30, 2020](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v2) 
