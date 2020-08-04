@@ -2,7 +2,7 @@
 
 [**Quick link to the review form**](https://docs.google.com/forms/d/11T5AVDPTFk7CXehQFsyYXRV9Gjhfa641BKkgA5e0lLE/edit)
 
-## Studies that need to be reviewed
+## Studies ready to be reviewed
 
 * [Bendavid et al., COVID-19 Antibody Seroprevalence in Santa Clara County, California.MedRXiv Apr 30, 2020](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v2) 
 * [Russell et al., Estimating the infection and case fatality ratio for coronavirus disease (COVID-19) using age-adjusted data from the outbreak on the Diamond Princess cruise ship, February 2020. Eurosurveillance Mar 26, 2020](https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2020.25.12.2000256#html_fulltext)
