@@ -1,4 +1,4 @@
-## [An empirical estimate of the infection fatality rate of COVID-19 from the first Italian outbreak, medRxiv, May 14, 2020](https://www.medrxiv.org/content/10.1101/2020.04.18.20070912v2.full.pdf)
+## [An empirical estimate of the infection fatality rate of COVID-19 from the first Italian outbreak, medRxiv v.2, May 14, 2020](https://www.medrxiv.org/content/10.1101/2020.04.18.20070912v2.full.pdf)
 
 *Gianluca Rinaldi, Matteo Paradisi*
 
