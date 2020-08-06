@@ -17,6 +17,7 @@
 * [Tian et al., Characteristics of COVID-19 infection in Beijing. J Infect Feb 27, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Tian-et-al.,-J-Infect-Feb-27,-2020)
 * [Grewelle et al., Estimating the Global Infection Fatality Rate of COVID-19. MedRXiv May 18, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Grewelle-et-al.,-MedRXiv-May-18,-2020)
 * [Villa et al., COVID-19: Recovering estimates of the infected fatality rate during an ongoing pandemic through partial data. MedRXiv Apr 14, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Villa-et-al.,-MedRXiv-Apr-14,-2020)
+* [Nishiura et al., The Rate of Underascertainment of Novel Coronavirus (2019-nCoV) Infection: Estimation Using Japanese Passengers Data on Evacuation Flights, J. Clin. Med., February 4, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Nishiura-et-al.,-J.-Clin.-Med.-Feb-4,-2020)
 
 ## Studies with completed reviews
 * No studies reviewed yet
