@@ -20,6 +20,7 @@
 * [Nishiura et al., The Rate of Underascertainment of Novel Coronavirus (2019-nCoV) Infection: Estimation Using Japanese Passengers Data on Evacuation Flights, J. Clin. Med., February 4, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Nishiura-et-al.,-J.-Clin.-Med.-Feb-4,-2020)
 * [Rinaldi et al., An empirical estimate of the infection fatality rate of COVID-19 from the first Italian outbreak, medRxiv, May 14, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Rinaldi-et-al.,-MedRXiv.-May-14,-2020)
 * [Shakiba et al., Seroprevalence of COVID-19 virus infection in Guilan province, Iran , medRxiv v.1, May 1, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Shakiba-et-al.,-MedRXiv.-v.1-May-1,-2020)
+* [Modi et al., How deadly is COVID-19? A rigorous analysis of excess mortality and age-dependent fatality rates in Italy medRxiv v.3, May 14, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Modi-et-al.,-MedRXiv.-v.3-May-14,-2020)
 
 ## Studies with completed reviews
 * No studies reviewed yet
