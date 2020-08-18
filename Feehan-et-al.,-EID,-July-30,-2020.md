@@ -10,7 +10,7 @@ No review completed. [**Review this study now**](https://docs.google.com/forms/d
 |---|---|
 |Peer reviewed|Yes|
 |Age specific estimates|No|
-|IFR estimate was the study primary objective|No|
+|IFR estimate was the study primary objective|Yes|
 |A model was fitted to derive the estimate|No|
 |Data used described in detail|Yes|
 |Data used for the estimate was observational data collected by the study|Yes|
