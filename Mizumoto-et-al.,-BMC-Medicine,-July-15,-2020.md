@@ -31,4 +31,19 @@ One review completed. [**Review this study now**](https://docs.google.com/forms/
 |Study methods|Estimate real-time IFR using integral equation model|
 |Data used|Laboratory-confirmed cases or deaths from Wuhan City and Japanese evacuees from Wuhan City|
 
+## First review
+|Question|Response|
+|---|---|
+|How would you rate the quality of the IFR estimate(s) in this study?|High quality. Data were described in detail and appropriate IFR estimation methods were used.|
+|Define as precisely as possible the reference population for which this IFR estimate can be inferred|Total infected population of Wuhan City, China.|
+|How representative is this estimate for the reference population defined in the previous question?|Highly representative|
+|Has a reasonable best effort been made by the study to represent the uncertainty of the estimate in the reference population?|Yes, a reasonable best effort has been made to represent uncertainty|
+|Indicate the importance of bias in this study|No bias, or only minor bias|
+|Would you use this estimate/study to inform your work?|Yes, I would use this estimate|
+|Please describe the strengths of this study|Model based estimates of both the total epidemic attack rate and case reporting rate were included. The infection fatality rate accounts for both under-reporting and asymptomatic cases.|
+|Please describe the weaknesses of this study|No corroborating sero-data. Would be nice to have support for estimated overall attack rate of ~18%.|
+
+
+
+
 
