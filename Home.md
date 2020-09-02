@@ -21,12 +21,14 @@
 * [Rinaldi et al., An empirical estimate of the infection fatality rate of COVID-19 from the first Italian outbreak, medRxiv, May 14, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Rinaldi-et-al.,-MedRXiv.-May-14,-2020)
 * [Shakiba et al., Seroprevalence of COVID-19 virus infection in Guilan province, Iran , medRxiv v.1, May 1, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Shakiba-et-al.,-MedRXiv.-v.1-May-1,-2020)
 * [Modi et al., How deadly is COVID-19? A rigorous analysis of excess mortality and age-dependent fatality rates in Italy medRxiv v.3, May 14, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Modi-et-al.,-MedRXiv.-v.3-May-14,-2020)
+
+## Studies with one review
 * [Menachemi et al., Population Point Prevalence of SARS-CoV-2 Infection Based on a Statewide Random Sample — Indiana, April 25–29, 2020, MMWR, July 24, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Menachemi-et-al.,-MMWR.-July-24,-2020)
 * [Feehan et al., Seroprevalence of SARS-CoV-2 and Infection Fatality Ratio, Orleans and Jefferson Parishes, Louisiana, USA, May 2020, EID, July 30, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Feehan-et-al.,-EID,-July-30,-2020)
 * [Mizumoto et al., Early epidemiological assessment of the transmission potential and virulence of coronavirus disease 2019 (COVID-19) in Wuhan City, China, January–February, 2020, BMC Medicine, July 15, 2020](https://github.com/midas-network/COVID19_IFR/wiki/Mizumoto-et-al.,-BMC-Medicine,-July-15,-2020)
 
-## Studies with completed reviews
-* No studies reviewed yet
+## Studies with more than one review
+* No completed reviews yet
 
 ## Comments and feedback
 _Please use this space for any comments, feedback, or ideas._
