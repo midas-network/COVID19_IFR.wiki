@@ -31,4 +31,15 @@ One review completed. [**Review this study now**](https://docs.google.com/forms/
 |Study methods|IFR estimated by dividing cumulative number of deaths by race by the number of people assumed to be recovered|
 |Data used|Data collected by study|
 
+## First review
+|Question|Response|
+|---|---|
+|How would you rate the quality of the IFR estimate(s) in this study?|High quality. Data were described in detail and appropriate IFR estimation methods were used.|
+|Define as precisely as possible the reference population for which this IFR estimate can be inferred|Orleans and Jefferson Parishes, LA, USA|
+|How representative is this estimate for the reference population defined in the previous question?|Highly representative|
+|Has a reasonable best effort been made by the study to represent the uncertainty of the estimate in the reference population?|Yes, a reasonable best effort has been made to represent uncertainty|
+|Indicate the importance of bias in this study|No bias, or only minor bias|
+|Would you use this estimate/study to inform your work?|Yes, I would use this estimate|
+|Please describe the strengths of this study|Study was specifically designed to estimate the infection-fatality-ratio; outcomes were based on survey data and not inferred reporting or modeled infection time series.|
+|Please describe the weaknesses of this study|Outcomes likely represent the credible upper bound on infection-fatality-ratio. Survey data were collected in early May 2020 in counties that experienced an acute outbreak with daily mortality rates peaking in mid April.|
 
