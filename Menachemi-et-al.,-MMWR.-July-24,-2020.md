@@ -31,4 +31,18 @@ One review completed. [**Review this study now**](https://docs.google.com/forms/
 |Study methods|Bootstrapping methods used to obtain point estimates|
 |Data used|Data collected by study|
 
+## First review
+|Question|Response|
+|---|---|
+|How would you rate the quality of the IFR estimate(s) in this study?|High quality. Data were described in detail and appropriate IFR estimation methods were used.|
+|Define as precisely as possible the reference population for which this IFR estimate can be inferred|Residents of Indiana, USA over the age of 12 yrs|
+|How representative is this estimate for the reference population defined in the previous question?|Highly representative|
+|Has a reasonable best effort been made by the study to represent the uncertainty of the estimate in the reference population?|Yes, a reasonable best effort has been made to represent uncertainty|
+|Indicate the importance of bias in this study|No bias, or only minor bias|
+|Would you use this estimate/study to inform your work?|Yes, I would use this estimate|
+|Please describe the strengths of this study|Study was designed to estimate overall attack rate; outcomes were based on survey data and not inferred reporting or modeled infection time series. |
+|Please describe the weaknesses of this study|Outcomes for infection fatality ratio are calculated in late April around peak daily mortality rates in Indiana, but point estimate for IFR seems moderate at about 0.6%. May be under-counting of mortality / excess deaths in rural locations.|
+
+
+
 
