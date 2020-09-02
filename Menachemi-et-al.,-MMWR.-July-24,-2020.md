@@ -3,7 +3,7 @@
 *Nir Menachemi, Constantin T. Yiannoutsos, Brian E. Dixon, Thomas J. Duszynski, William F. Fadel, Kara K. Wools-Kaloustian, Nadia Unruh Needleman, Kristina Box, Virginia Caine, Connor Norwood, Lindsay Weaver, Paul K. Halverson*
 
 ## Review Status
-No review completed. [**Review this study now**](https://docs.google.com/forms/d/11T5AVDPTFk7CXehQFsyYXRV9Gjhfa641BKkgA5e0lLE/edit)
+One review completed. [**Review this study now**](https://docs.google.com/forms/d/11T5AVDPTFk7CXehQFsyYXRV9Gjhfa641BKkgA5e0lLE/edit)
 
 ## Study Pre-review assessment
 |Study characteristic|Value|
